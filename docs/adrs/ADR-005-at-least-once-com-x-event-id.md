@@ -1,9 +1,12 @@
 # ADR-005 — Garantia at-least-once com `X-Event-Id` para deduplicação no cliente
 
-- **Status:** Aceito
 - **Data da decisão:** reunião técnica de quinta-feira, [09:24]–[09:26]
 - **Decisores:** Diego, Larissa; Sofia levantou o ônus para o cliente; Marcos assumiu a comunicação
 - **Documentos relacionados:** [RFC](../RFC.md) · [FDD §5.7](../FDD.md#57-requisição-enviada-ao-cliente-outbound) · [ADR-003](ADR-003-retry-com-backoff-e-dlq.md)
+
+## Status
+
+Aceito
 
 ## Contexto
 

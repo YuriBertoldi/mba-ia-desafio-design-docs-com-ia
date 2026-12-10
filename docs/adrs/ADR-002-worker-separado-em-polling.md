@@ -1,9 +1,12 @@
 # ADR-002 — Worker em processo separado, lendo a outbox por polling de 2 segundos
 
-- **Status:** Aceito
 - **Data da decisão:** reunião técnica de quinta-feira, [09:10]–[09:13]
 - **Decisores:** Larissa, Diego, Bruno; Marcos validou o requisito de latência
 - **Documentos relacionados:** [RFC](../RFC.md) · [FDD §4.2](../FDD.md#42-processamento-pelo-worker) · [ADR-001](ADR-001-outbox-no-mysql.md)
+
+## Status
+
+Aceito
 
 ## Contexto
 

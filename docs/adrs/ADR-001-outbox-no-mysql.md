@@ -1,9 +1,12 @@
 # ADR-001 — Padrão Outbox no MySQL existente
 
-- **Status:** Aceito
 - **Data da decisão:** reunião técnica de quinta-feira, [09:08]
 - **Decisores:** Larissa (Tech Lead), Diego (Plataforma), Bruno (Pedidos)
 - **Documentos relacionados:** [RFC](../RFC.md) · [FDD §4.1](../FDD.md#41-criação-do-evento-na-outbox) · [ADR-002](ADR-002-worker-separado-em-polling.md)
+
+## Status
+
+Aceito
 
 ## Contexto
 

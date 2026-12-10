@@ -1,9 +1,12 @@
 # ADR-006 — Reuso dos padrões existentes do projeto no módulo de webhooks
 
-- **Status:** Aceito
 - **Data da decisão:** reunião técnica de quinta-feira, [09:27]–[09:30] e [09:36]
 - **Decisores:** Larissa, Bruno, Diego
 - **Documentos relacionados:** [RFC](../RFC.md) · [FDD §11 — Integração com o sistema existente](../FDD.md#11-integração-com-o-sistema-existente)
+
+## Status
+
+Aceito
 
 ## Contexto
 

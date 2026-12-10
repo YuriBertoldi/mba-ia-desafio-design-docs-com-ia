@@ -40,7 +40,7 @@ Hoje o OMS não tem nenhum mecanismo de notificação externa. O ciclo de vida d
 
 | ID | Objetivo | Métrica | Meta | Origem |
 |---|---|---|---|---|
-| PRD-OBJ-01 | Notificar "em tempo real" | Tempo entre a mudança de status e a primeira entrega bem-sucedida | **≤ 10 s** (p95), com polling de 2 s | [09:02] Marcos, [09:10] Larissa |
+| PRD-OBJ-01 | Notificar "em tempo real" | Tempo entre a mudança de status e a primeira entrega bem-sucedida | **< 10 s** ("qualquer coisa abaixo de 10 segundos"), com polling de 2 s | [09:02] Marcos, [09:10] Larissa |
 | PRD-OBJ-02 | Reter os clientes que pediram a feature | Clientes B2B solicitantes com webhook em produção | **3 de 3** até o fim de novembro | [09:00] Marcos, [09:45] Marcos |
 | PRD-OBJ-03 | Não perder notificações por indisponibilidade do cliente | Janela de retentativa automática | **~15 h** (5 retentativas); 0 eventos perdidos sem registro na DLQ | [09:17] Diego, [09:18] Diego |
 | PRD-OBJ-04 | Entregar no prazo combinado | Sprints até a produção | **3 sprints**, com revisão de segurança | [09:46] Larissa, [09:47] Larissa |

@@ -1,9 +1,12 @@
 # ADR-003 — Retry com backoff exponencial fixo e DLQ em tabela separada
 
-- **Status:** Aceito
 - **Data da decisão:** reunião técnica de quinta-feira, [09:15]–[09:19] e [09:36]
 - **Decisores:** Larissa, Diego, Bruno, Marcos; Sofia definiu a permissão do replay
 - **Documentos relacionados:** [RFC](../RFC.md) · [FDD §4.3 e §4.4](../FDD.md#43-retry-com-backoff) · [ADR-001](ADR-001-outbox-no-mysql.md)
+
+## Status
+
+Aceito
 
 ## Contexto
 

@@ -26,7 +26,7 @@ Os itens marcados como _(proposta)_ no FDD não foram fechados na reunião. Eles
 | PRD-CEN-01 | docs/PRD.md | Cenário | Filtro "só SHIPPED e DELIVERED" | TRANSCRICAO | [09:33] Marcos |
 | PRD-CEN-02 | docs/PRD.md | Cenário | Cliente em manutenção planejada de 2 h | TRANSCRICAO | [09:16] Diego |
 | PRD-CEN-03 | docs/PRD.md | Cenário | Rotação de secret após vazamento | TRANSCRICAO | [09:22] Diego |
-| PRD-OBJ-01 | docs/PRD.md | Métrica | Latência ≤ 10 s até a primeira entrega | TRANSCRICAO | [09:02] Marcos |
+| PRD-OBJ-01 | docs/PRD.md | Métrica | Latência abaixo de 10 s até a primeira entrega | TRANSCRICAO | [09:02] Marcos |
 | PRD-OBJ-02 | docs/PRD.md | Métrica | 3 de 3 clientes em produção até o fim de novembro | TRANSCRICAO | [09:45] Marcos |
 | PRD-OBJ-03 | docs/PRD.md | Métrica | Janela de retentativa de ~15 h | TRANSCRICAO | [09:17] Diego |
 | PRD-OBJ-04 | docs/PRD.md | Métrica | Entrega em 3 sprints, com revisão de segurança | TRANSCRICAO | [09:47] Larissa |

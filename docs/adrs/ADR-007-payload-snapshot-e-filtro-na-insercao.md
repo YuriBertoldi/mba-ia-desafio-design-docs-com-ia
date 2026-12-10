@@ -1,9 +1,12 @@
 # ADR-007 — Payload enxuto renderizado como snapshot na inserção, com filtro de eventos na inserção
 
-- **Status:** Aceito
 - **Data da decisão:** reunião técnica de quinta-feira, [09:33]–[09:34], [09:43]–[09:45] e [09:51]–[09:52]
 - **Decisores:** Larissa, Diego, Bruno, Marcos, Sofia
 - **Documentos relacionados:** [FDD §4.1 e §5.7](../FDD.md#41-criação-do-evento-na-outbox) · [ADR-001](ADR-001-outbox-no-mysql.md)
+
+## Status
+
+Aceito
 
 ## Contexto
 

@@ -1,9 +1,12 @@
 # ADR-004 — Autenticação HMAC-SHA256 com secret por endpoint e rotação com carência de 24h
 
-- **Status:** Aceito, com revisão de segurança obrigatória antes do deploy ([09:46] Sofia)
 - **Data da decisão:** reunião técnica de quinta-feira, [09:19]–[09:23]
 - **Decisores:** Sofia (Segurança), Larissa, Bruno, Diego
 - **Documentos relacionados:** [RFC](../RFC.md) · [FDD §5.6 e §5.7](../FDD.md#57-requisição-enviada-ao-cliente-outbound) · [ADR-005](ADR-005-at-least-once-com-x-event-id.md)
+
+## Status
+
+Aceito, com revisão de segurança obrigatória antes do deploy ([09:46] Sofia)
 
 ## Contexto
 

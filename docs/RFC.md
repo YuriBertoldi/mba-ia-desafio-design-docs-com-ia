@@ -57,7 +57,7 @@ A proposta tem cinco componentes:
    - Cada payload tem no máximo 64 KB.
 
    Ver [ADR-004](adrs/ADR-004-hmac-sha256-com-secret-por-endpoint.md).
-5. **API de gestão.** Ficam no módulo `src/modules/webhooks/`, no padrão dos demais ([ADR-006](adrs/ADR-006-reuso-dos-padroes-do-projeto.md)):
+5. **API de gestão.** Ficam no módulo `src/modules/webhooks/` **(novo)**, no padrão dos demais ([ADR-006](adrs/ADR-006-reuso-dos-padroes-do-projeto.md)):
    - CRUD de configuração de webhooks;
    - rotação de secret;
    - histórico de entregas;
